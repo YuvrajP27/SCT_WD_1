@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Navigation Menu</title>
+    <link rel="stylesheet" href="LandingPage.css">
+</head>
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-indicator" id="scrollIndicator"></div>
+
+    <!-- Navigation Menu -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">🚀</div>
+                <span>NaviPro</span>
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active" data-section="home">
+                        🏠 Home
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link" data-section="about">
+                        👤 About
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link" data-section="services">
+                        ⚙️ Services
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portfolio" class="nav-link" data-section="portfolio">
+                        💼 Portfolio
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link" data-section="contact">
+                        📧 Contact
+                    </a>
+                </li>
+            </ul>
+            
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                ☰
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="content-section" id="home">
+            <div class="hero-section fade-in-up">
+                <h1 class="hero-title">Welcome to NaviPro</h1>
+                <p class="hero-subtitle">Experience the future of interactive navigation with smooth animations and modern design</p>
+                
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🎨</div>
+                        <h3 class="feature-title">Modern Design</h3>
+                        <p class="feature-description">Beautiful glassmorphism effects with smooth transitions and animations</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">📱</div>
+                        <h3 class="feature-title">Responsive</h3>
+                        <p class="feature-description">Perfectly adapts to all screen sizes with mobile-first approach</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3 class="feature-title">Fast & Smooth</h3>
+                        <p class="feature-description">Optimized performance with hardware-accelerated animations</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Additional Content Sections -->
+        <section class="content-section" id="about">
+            <div class="hero-section fade-in-up">
+                <h2 class="hero-title">About Us</h2>
+                <p class="hero-subtitle">We create exceptional digital experiences with cutting-edge technology</p>
+            </div>
+        </section>
+
+        <section class="content-section" id="services">
+            <div class="hero-section fade-in-up">
+                <h2 class="hero-title">Our Services</h2>
+                <p class="hero-subtitle">From web development to UI/UX design, we deliver excellence</p>
+            </div>
+        </section>
+
+        <section class="content-section" id="portfolio">
+            <div class="hero-section fade-in-up">
+                <h2 class="hero-title">Portfolio</h2>
+                <p class="hero-subtitle">Discover our latest projects and creative solutions</p>
+            </div>
+        </section>
+
+        <section class="content-section" id="contact">
+            <div class="hero-section fade-in-up">
+                <h2 class="hero-title">Get in Touch</h2>
+                <p class="hero-subtitle">Ready to start your next project? Let's collaborate!</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="LandingPage.js"></script>
+</body>
+</html>
